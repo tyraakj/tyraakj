@@ -1,124 +1,94 @@
-<!-- ╔══════════════════════════════════════════════╗ -->
-<!-- ║             HERO SCRAPBOOK BANNER            ║ -->
-<!-- ╚══════════════════════════════════════════════╝ -->
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Tyra Kj — Full Stack · AI Infra · Web3" />
+  <img src="./assets/hero-ascii.svg" width="100%" alt="Tyra KJ — Full-Stack & AI Engineer" />
 </p>
 
 <p align="center">
-  <em>"Most of my time goes into figuring out how <b>complex systems break</b> and building better alternatives.<br/>From <b>SVM &amp; EVM protocols to deep learning models</b>—if it solves an actual friction, I want to build it."</em>
+  <a href="#sector-01--hacks--wins">Hacks &amp; Wins</a> ·
+  <a href="#sector-02--projects">Projects</a> ·
+  <a href="#sector-03--tech-stack">Tech Stack</a> ·
+  <a href="#checkered-finish--contact-me">Contact</a> ·
+  <a href="https://tyrakj.vercel.app">Visual Portfolio ↗</a> ·
+  <a href="https://tyrakj.vercel.app/?view=agent">For Agents (llms.txt) ↗</a>
 </p>
 
-<!-- ─── DIVIDER ─────────────────────────────────────────────── -->
-<p align="center"><img src="./assets/divider_grunge.svg" width="100%" alt="· · ·" /></p>
+---
 
-## 🛠️ Tech Stack
+## SECTOR 01 // Hacks & Wins
 
-<div align="center">
+### `01` AirLink — Speaker · Codex DevDay Exchange Community (Mumbai)
+Presented AirLink at Codex DevDay Exchange Community in Mumbai, detailing its outbound WebSocket reverse tunnel, MCP tool orchestration protocol, and ultra-low latency `<50ms` token streaming pipeline.
+- **GitHub Repo:** [Team-Managed/AirLink ↗](https://github.com/Team-Managed/AirLink)
 
-<img src="https://skillicons.dev/icons?i=ts,python,rust,solidity,react,nextjs,tailwind,nodejs&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=fastapi,redis,postgres,kafka,docker,pytorch,tensorflow&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,vercel,vite,figma,vscode&theme=dark" />
+### `02` Torrentia — Track Winner · Monad Blitz Mumbai V4
+Decentralized peer-to-peer AI model weights delivery network leveraging WebRTC data channels and high-throughput atomic micropayments.
+- **GitHub Repo:** [tyraakj/torrentia ↗](https://github.com/tyraakj/torrentia)
 
-</div>
+### `03` fheENV — Privacy Pioneer Winner · Fhenix Hackathon
+Zero-trust encrypted secrets and configuration manager that stores and evaluates environment variables directly on encrypted state using Fully Homomorphic Encryption (FHE).
+- **GitHub Repo:** [Team-Managed/fheENV ↗](https://github.com/Team-Managed/fheENV)
 
-<br>
+### `04` MelodyPay — Prize Winner · Monad Blitz Mumbai V3
+Acoustic offline crypto payment protocol that signs transactions offline and broadcasts them over near-ultrasonic audio frequencies without cellular or internet connectivity.
+- **GitHub Repo:** [Team-Managed/MelodyPay ↗](https://github.com/Team-Managed/MelodyPay)
 
-<div align="center">
-
-| Category | Technologies |
-|:---|:---|
-| **Languages** | TypeScript · Python · Rust · Solidity · JavaScript · C++ |
-| **Frontend & Mobile** | React · Next.js · React Native · TailwindCSS · Vite |
-| **Backend & Systems** | FastAPI · Node.js · Redis · PostgreSQL · Docker · Apache Kafka |
-| **AI & Deep Learning** | PyTorch · CUDA · TensorFlow · Hugging Face Transformers · LangGraph |
-| **Web3 & Protocols** | Anchor · SVM · EVM · ethers.js · viem · Hardhat · Solidity · OpenZeppelin |
-| **Infra & Tooling** | Docker · Linux · GitHub Actions · Vercel · Git |
-
-</div>
-
-<!-- ─── DIVIDER ─────────────────────────────────────────────── -->
-<p align="center"><img src="./assets/divider_grunge.svg" width="100%" alt="· · ·" /></p>
-
-## 🚀 Featured Projects
-
-<a name="featured-projects"></a>
-
-### ⚡ Solaxis — Sovereign Serverless Micro-Instance Engine for Solana
-
-> Execute zero-gas, sub-10ms compute loops offloaded from Solana L1 into **Ephemeral Rollups (ER)** and **Private Ephemeral Rollups (PER inside Intel TDX TEE enclaves)** — with atomic on-chain settlement.
-
-* **Core Innovation:** Turns Solana PDAs into on-demand serverless micro-VMs (~65x faster than L1 block times) with confidential hardware enclaves and atomic L1 state commits.
-* **Stack:** `Anchor` · `Rust` · `MagicBlock ER SDK` · `Intel TDX TEE` · `Next.js 15` · `TypeScript SDK`
-* 🔗 [View Repository](https://github.com/Team-Managed/Solaxis)
+### `05` Vaulted — Tychi Labs Recognition · HackWithIndia 3.0
+Automated milestone escrow platform featuring account/transaction abstraction, on-chain caller identity enforcement, and dispute resolution state machine.
+- **GitHub Repo:** [tyraakj/Vaulted ↗](https://github.com/tyraakj/Vaulted)
 
 ---
 
-### 📱 AirLink — Remote AI Agent Harness
+## SECTOR 02 // Projects
 
-> Remotely prompt, stream tokens, inspect Git diffs, and approve destructive operations on your **local AI coding agent from your mobile phone** — without opening a single inbound port.
-
-* **Core Innovation:** Outbound WebSocket relay tunneling to local MCP tool servers, 500-event ring buffer for instant reconnection catch-up, and 180s human-in-the-loop approval drawers.
-* **Stack:** `React Native` · `Expo` · `MCP Tools` · `TrueForge SDK` · `WebSockets`
-* 🔗 [View Repository](https://github.com/Team-Managed/AirLink)
-
----
-
-### 🔒 Privacy & Semantic Cache Proxy
-
-> An OpenAI-API-compatible gateway that **masks PII before it leaves your infrastructure**, caches semantically-similar queries via vector similarity search, and streams real-time rehydrated responses.
-
-* **Core Innovation:** Sliding buffer streaming unmasking hooks, Shannon entropy secrets scanner, and Redis-backed semantic vector lookup to cut LLM inference costs with zero data exposure.
-* **Stack:** `LiteLLM` · `Presidio` · `Redis` · `Qdrant` · `Python`
-* 🔗 [View Repository](https://github.com/tyraakj/privacy-semantic-cache-proxy) · 📖 [Architecture Deep-Dive](https://github.com/tyraakj/privacy-semantic-cache-proxy/blob/main/ARCHITECTURE.md)
+### `01` Torrentia — High-Throughput P2P Content Distribution Network
+- Architected a decentralized P2P content delivery network for multi-GB AI weights, partitioning binaries into 1 MiB SHA-256 content-addressed blocks streamed over WebRTC data channels with adaptive backpressure and progressive IndexedDB reassembly.
+- Engineered a high-concurrency Go WebSocket tracker with heartbeat liveness probes for swarm discovery, pairing mesh routing with an HTTP 402 protocol that executes atomic two-party settlement prior to chunk dispatch.
+- **Stack:** `Go` · `WebRTC` · `TypeScript` · `React` · `IPFS`
+- **Links:** [GitHub Repo ↗](https://github.com/tyraakj/torrentia) · [Demo Video ↗](https://www.youtube.com/watch?v=ugdvt36h2M0)
 
 ---
 
-### ⛓️ Vaulted — Gasless Freelance Escrow Protocol
+### `02` AirLink — Remote Execution Harness & Safety Gateway
+- Architected an open-source remote harness for autonomous AI coding agents, orchestrating local Model Context Protocol (MCP) tool servers to stream real-time LLM token generation and Git diffs at `<50ms` latency via an outbound WebSocket reverse tunnel (0 open ports).
+- Enforced runtime safety against destructive agent actions (shell execution, file overwrites) via an interactive 180s Human-in-the-Loop (HITL) gate with automated fallback denial, backed by a 500-event ring buffer (`<500 KB` RAM) for lossless event replay.
+- **Stack:** `TypeScript` · `React Native` · `WebSockets` · `MCP` · `Node.js`
+- **Links:** [GitHub Repo ↗](https://github.com/Team-Managed/AirLink) · [Demo Video ↗](https://www.youtube.com/watch?v=Mmmnd_X7pFs)
 
-> A **non-custodial freelance escrow platform** on Base Sepolia. Payment locks on-chain on job creation and releases only upon verified delivery — neither client nor freelancer ever needs native ETH for gas.
+---
 
-* **Core Innovation:** Gasless meta-transaction execution via UGF SDK & ERC-3009 transfer authorizations, paired with OpenZeppelin dispute state machines and 7-day auto-release fallbacks.
-* **Stack:** `React` · `Solidity` · `ethers.js` · `UGF SDK` · `OpenZeppelin` · `Base Sepolia`
-* 🔗 [View Repository](https://github.com/tyraakj/Vaulted)
+### `03` Caliper `[IN PROGRESS]` — Local-First LLM Inference Load Tester
+- A local-first web app for load testing LLM inference endpoints that visualizes TTFT, TPS, and p99 latency in real time with no account, no data leaving your machine.
+- **Links:** [GitHub Repo ↗](https://github.com/tyraakj/Caliper)
 
-<!-- ─── DIVIDER ─────────────────────────────────────────────── -->
-<p align="center"><img src="./assets/divider_grunge.svg" width="100%" alt="· · ·" /></p>
+---
 
-## 📊 GitHub Activity & Live Contributions
+## SECTOR 03 // Tech Stack
 
-<div align="center">
+| # | Category | Stack |
+|:---|:---|:---|
+| `01` | **Languages** | `Go` · `Rust` · `TypeScript` · `Python` · `JavaScript` · `SQL` |
+| `02` | **Systems & Backend** | `WebSockets` · `WebRTC` · `Node.js` · `FastAPI` · `PostgreSQL` · `Redis` · `BullMQ` |
+| `03` | **Security & Infrastructure** | `Docker` · `Linux` · `CI/CD (GitHub Actions)` · `Git` · `JWE/JWT` · `Cryptography` |
+| `04` | **Frontend & Mobile** | `Next.js` · `React` · `React Native (Expo)` · `TailwindCSS` · `Vite` · `Zod` |
 
-<p align="center">
-  <img src="./assets/activity_card.svg" width="310" alt="GitHub Activity - 974+ Contributions" />
-</p>
+---
 
-<br>
+## CHECKERED FINISH // Contact Me
 
-<!-- Snake Contribution Animation -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tyraakj/tyraakj/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tyraakj/tyraakj/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tyraakj/tyraakj/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+```text
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+                      CHECKERED FINISH // ROUTE TERMINUS
+```
 
-</div>
+| Route | Signpost | Destination |
+|:---|:---|:---|
+| `PORTFOLIO ───▶` | Interactive Drive World | [tyrakj.vercel.app ↗](https://tyrakj.vercel.app) |
+| `FOR AGENTS ──▶` | Plain Markdown / `llms.txt` | [tyrakj.vercel.app/?view=agent ↗](https://tyrakj.vercel.app/?view=agent) |
+| `EMAIL ───────▶` | Direct Mail | [tyra191712@gmail.com ↗](mailto:tyra191712@gmail.com) |
+| `◀────── GITHUB` | Repositories & OSS | [github.com/tyraakj ↗](https://github.com/tyraakj) |
+| `◀──── LINKEDIN` | Career Profile | [linkedin.com/in/tyraakj ↗](https://linkedin.com/in/tyraakj) |
+| `X // SOCIAL ─▶` | Updates & Notes | [x.com/tyraaakj ↗](https://x.com/tyraaakj) |
 
-<!-- ─── DIVIDER ─────────────────────────────────────────────── -->
-<p align="center"><img src="./assets/divider_grunge.svg" width="100%" alt="· · ·" /></p>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://tyrakj.vercel.app"><img src="./assets/card_portfolio.svg" height="85" alt="Portfolio" /></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/tyraakj/"><img src="./assets/card_linkedin.svg" height="85" alt="LinkedIn" /></a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:tyra191712@gmail.com"><img src="./assets/card_email.svg" height="85" alt="Email" /></a>
-
-<br><br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=tyraakj&color=2563eb&style=flat-square&label=Profile+Views)
-
-</div>
+```text
+© 2026 TYRA KJ                                            HTTP 200 OK // <EOF>
+```

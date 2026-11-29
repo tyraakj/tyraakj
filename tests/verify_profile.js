@@ -1,84 +1,107 @@
-const fs = require('fs');
-const path = require('path');
+const fs = require("fs");
 
-const REQUIRED_ASSETS = {
-  'assets/hero.svg': [900, 360],
-  'assets/activity_card.svg': [320, 350],
-  'assets/divider_grunge.svg': [900, 24],
-  'assets/card_portfolio.svg': [265, 90],
-  'assets/card_linkedin.svg': [265, 90],
-  'assets/card_email.svg': [265, 90],
-};
+const HERO_BANNER = "assets/hero-ascii.svg";
 
-const FORBIDDEN_COLORS = [/#eab308/i, /#facc15/i];
+const REMOVED_LEGACY_SVGS = [
+  "assets/hero.svg",
+  "assets/activity_card.svg",
+  "assets/divider_grunge.svg",
+  "assets/card_portfolio.svg",
+  "assets/card_linkedin.svg",
+  "assets/card_email.svg",
+  "header.svg",
+  "footer.svg",
+  "divider.svg",
+  "card_portfolio.svg",
+  "card_linkedin.svg",
+  "card_email.svg",
+];
 
-function testAssetsExistAndValid() {
-  for (const [relPath, [expectedW, expectedH]] of Object.entries(REQUIRED_ASSETS)) {
-    if (!fs.existsSync(relPath)) {
-      throw new Error(`Missing asset: ${relPath}`);
-    }
-    const content = fs.readFileSync(relPath, 'utf8');
+const REQUIRED_SNIPPETS = [
+  HERO_BANNER,
+  "SECTOR 01 // Hacks & Wins",
+  "SECTOR 02 // Projects",
+  "SECTOR 03 // Tech Stack",
+  "CHECKERED FINISH // Contact Me",
+  "https://github.com/Team-Managed/AirLink",
+  "https://github.com/tyraakj/torrentia",
+  "https://github.com/Team-Managed/fheENV",
+  "https://github.com/Team-Managed/MelodyPay",
+  "https://github.com/tyraakj/Vaulted",
+  "https://github.com/tyraakj/Caliper",
+  "[IN PROGRESS]",
+  "ugdvt36h2M0",
+  "Mmmnd_X7pFs",
+  "https://tyrakj.vercel.app",
+  "https://tyrakj.vercel.app/?view=agent",
+  "https://linkedin.com/in/tyraakj",
+  "https://x.com/tyraaakj",
+  "mailto:tyra191712@gmail.com",
+  "HTTP 200 OK // <EOF>",
+];
 
-    // Basic XML check
-    if (!content.trim().startsWith('<svg') || !content.trim().endsWith('</svg>')) {
-      throw new Error(`Invalid SVG root in ${relPath}`);
-    }
+function testHeroBannerSvg() {
+  if (!fs.existsSync(HERO_BANNER)) {
+    throw new Error(`Missing hero banner SVG: ${HERO_BANNER}`);
+  }
+  const svg = fs.readFileSync(HERO_BANNER, "utf8").trim();
+  if (!svg.startsWith("<svg") || !svg.endsWith("</svg>")) {
+    throw new Error(`Invalid SVG root in ${HERO_BANNER}`);
+  }
+  const vbMatch = svg.match(/viewBox\s*=\s*["']([^"']+)["']/i);
+  if (!vbMatch) {
+    throw new Error(`Missing viewBox in ${HERO_BANNER}`);
+  }
+  const parts = vbMatch[1].trim().split(/\s+/).map(Number);
+  if (parts.length !== 4 || parts[2] !== 900 || parts[3] !== 380) {
+    throw new Error(`Unexpected viewBox in ${HERO_BANNER}: ${vbMatch[1]}`);
+  }
+  if (!svg.includes("<animateMotion") || !svg.includes("asciiShimmer") || !svg.includes("tileIgnite")) {
+    throw new Error(`Missing expected car/wave/tile animations in ${HERO_BANNER}`);
+  }
+}
 
-    // Check viewBox
-    const vbMatch = content.match(/viewBox\s*=\s*["']([^"']+)["']/i);
-    if (!vbMatch) {
-      throw new Error(`Missing viewBox in ${relPath}`);
-    }
-    const parts = vbMatch[1].trim().split(/\s+/).map(Number);
-    if (parts.length !== 4) {
-      throw new Error(`Malformed viewBox in ${relPath}: ${vbMatch[1]}`);
-    }
-    if (parts[2] !== expectedW || parts[3] !== expectedH) {
-      throw new Error(`Dimension mismatch in ${relPath}: expected ${expectedW}x${expectedH}, got ${parts[2]}x${parts[3]}`);
-    }
-
-    // Check forbidden colors
-    for (const pat of FORBIDDEN_COLORS) {
-      if (pat.test(content)) {
-        throw new Error(`Forbidden color ${pat} found in ${relPath}`);
-      }
+function testLegacySvgsRemoved() {
+  for (const relPath of REMOVED_LEGACY_SVGS) {
+    if (fs.existsSync(relPath)) {
+      throw new Error(`Legacy SVG should have been removed: ${relPath}`);
     }
   }
 }
 
-function testReadmeStructure() {
-  if (!fs.existsSync('README.md')) {
-    throw new Error('README.md is missing');
+function testReadmeSyncedToPortfolio() {
+  if (!fs.existsSync("README.md")) {
+    throw new Error("README.md is missing");
   }
-  const readme = fs.readFileSync('README.md', 'utf8');
+  const readme = fs.readFileSync("README.md", "utf8");
 
-  // Must link all 4 projects
-  if (!readme.includes('https://github.com/Team-Managed/Solaxis')) {
-    throw new Error('Solaxis link missing in README.md');
-  }
-  if (!readme.includes('https://github.com/Team-Managed/AirLink')) {
-    throw new Error('AirLink link missing in README.md');
-  }
-  if (!readme.includes('privacy-semantic-cache-proxy')) {
-    throw new Error('Privacy Proxy link missing in README.md');
-  }
-  if (!readme.includes('Vaulted')) {
-    throw new Error('Vaulted link missing in README.md');
-  }
-
-  // Must reference all required assets
-  for (const asset of Object.keys(REQUIRED_ASSETS)) {
-    if (!readme.includes(asset)) {
-      throw new Error(`Asset ${asset} not referenced in README.md`);
+  for (const legacyRef of REMOVED_LEGACY_SVGS) {
+    if (readme.includes(legacyRef)) {
+      throw new Error(`Legacy SVG reference still in README.md: ${legacyRef}`);
     }
+  }
+
+  if (readme.includes("Astryx.ai") || readme.includes("GarunaCDX") || readme.includes("Zeu at riidl")) {
+    throw new Error("Experience entries should not be present in README.md");
+  }
+
+  for (const snippet of REQUIRED_SNIPPETS) {
+    if (!readme.includes(snippet)) {
+      throw new Error(`Missing required synced content in README.md: ${snippet}`);
+    }
+  }
+
+  if (readme.indexOf("SECTOR 01 // Hacks & Wins") > readme.indexOf("SECTOR 02 // Projects")) {
+    throw new Error("Expected Hacks & Wins to appear before Projects");
   }
 }
 
 try {
-  testAssetsExistAndValid();
-  testReadmeStructure();
-  console.log('All profile verification tests passed!');
+  testHeroBannerSvg();
+  testLegacySvgsRemoved();
+  testReadmeSyncedToPortfolio();
+  console.log("All profile verification tests passed!");
 } catch (err) {
-  console.error('VERIFICATION FAILED:', err.message);
+  console.error("VERIFICATION FAILED:", err.message);
   process.exit(1);
 }
