@@ -64,23 +64,11 @@ Automated milestone escrow platform featuring account/transaction abstraction, o
 ## SECTOR 03 // Tech Stack
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,rust,ts,py,js,solidity,react&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,rust,ts,py,js,solidity,react&theme=light" />
-    <img src="https://skillicons.dev/icons?i=go,rust,ts,py,js,solidity,react&theme=dark" alt="Languages and Core Stack" />
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,tailwind,vite,nodejs,fastapi,postgres,redis&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,tailwind,vite,nodejs,fastapi,postgres,redis&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nextjs,tailwind,vite,nodejs,fastapi,postgres,redis&theme=dark" alt="Frameworks, Backend, and Data" />
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,githubactions,git,github,vercel,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,linux,githubactions,git,github,vercel,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=docker,linux,githubactions,git,github,vercel,vscode&theme=dark" alt="Infrastructure and Tooling" />
-  </picture>
+
+<img src="https://skillicons.dev/icons?i=go,rust,ts,python,js,solidity,react&theme=dark" alt="Languages and Core Stack" /><br/>
+<img src="https://skillicons.dev/icons?i=nextjs,tailwind,vite,nodejs,fastapi,postgres,redis&theme=dark" alt="Frameworks, Backend, and Data" /><br/>
+<img src="https://skillicons.dev/icons?i=docker,linux,githubactions,git,github,vercel,vscode&theme=dark" alt="Infrastructure and Tooling" />
+
 </div>
 
 <br/>
